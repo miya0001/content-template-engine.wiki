@@ -11,8 +11,8 @@ Welcome to the content-template-engine wiki!
 * Secure!
   * You can restrict users to write template.
   * Automatic escaping is enabled. 
-* There is custom filters for WordPress. [See also](Filters).
-* There is custom functions for WordPress. [See also](Functions).
+* There are custom filters for WordPress. [See also](Filters).
+* There are custom functions for WordPress. [See also](Functions).
 
 ## Requires
 
