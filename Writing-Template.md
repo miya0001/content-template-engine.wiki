@@ -16,7 +16,7 @@ Then:
 <p>Hello World!</p>
 ```
 
-### Variables from custom field
+### Variables from custom fields
 
 If you would set a custom field,
 
@@ -28,9 +28,9 @@ Then you can write template like following.
 <h2>{{ post.event_title }}</h2>
 ```
 
-### Variables from Advanced Custom Field
+### Variables from Advanced Custom Fields
 
-Variables by Advanced Custom Field is assigned as `acf`.
+Variables by Advanced Custom Fields is assigned as `acf`.
 
 ```
 <p>{{ acf.my_field }}</p>
