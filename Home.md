@@ -1,7 +1,5 @@
 Welcome to the content-template-engine wiki!
 
-![](https://www.evernote.com/l/ABX1NGcc6cZKSpJ7p9l93rLkCOMI19_In_UB/image.png)
-
 ## Features
 
 * It enables [Twig](http://twig.sensiolabs.org/) template engine in your WordPress contents.
@@ -21,3 +19,13 @@ Welcome to the content-template-engine wiki!
   * `is_page()`
   * `is_singular()`
   * And more!
+
+## Screenshots
+
+### You can use Twig template in your post.
+
+![](https://www.evernote.com/l/ABX1NGcc6cZKSpJ7p9l93rLkCOMI19_In_UB/image.png)
+
+### It is the output example
+
+![](https://www.evernote.com/l/ABV8L4Vn8YJM9LWXv5q8bi_lc-bhlLD_uV8B/image.png)
