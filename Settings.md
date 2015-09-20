@@ -1,4 +1,4 @@
-There is a meta box in post/page screen.
+There is a meta box in post/page screen. You can setup some options for each posts/pages.
 
 ![](https://www.evernote.com/l/ABWzZo9t8fdCeJg5zBOGtyrydRfFW4dImFMB/image.png)
 
