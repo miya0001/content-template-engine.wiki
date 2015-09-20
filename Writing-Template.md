@@ -94,3 +94,5 @@ Next example, `{% if %} ... {% endif %}` allows for conditional execution of cod
   <h2>Hello</h2>
 {% endif %}
 ```
+
+See also [Twig official documentation](http://twig.sensiolabs.org/documentation).
