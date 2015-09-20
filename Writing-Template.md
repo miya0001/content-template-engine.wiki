@@ -52,3 +52,43 @@ Also, you can use [The Repeater Fields](http://www.advancedcustomfields.com/add-
 Then:
 
 ![](https://www.evernote.com/l/ABXEaughf8BPLogS6S6sckTrzazjMv_ILaEB/image.png)
+
+## Filters
+
+Variables can be modified by filters. Filters are separated from the variable by a pipe symbol `|`. Multiple filters can be chained. The output of one filter is applied to the next.
+
+Following example escapes html tags.
+
+```
+{{ post.post_title | esc_html }}
+```
+
+The Content Template Engine is enabled `autoescape` by default.
+
+## Functions
+
+Functions can be called to generate content. Functions are called by their name followed by parentheses (()) and may have arguments.
+
+Following example includes specific post by `post_id`.
+
+```
+{% include_post( '1234' ) %}
+```
+
+## Control Structure
+
+For example, to display a list of fruits provided in a variable called fruits, use the `for` tag:
+
+```
+{% for fruit in acf.fruits %}
+  <li>{{ fruit.name }}: {{ fruit.price | number_format }}</li>
+{% endfor %}
+```
+
+Next example, `{% if %} ... {% endif %}` allows for conditional execution of code fragments:
+
+```
+{% if is_home() %}
+  <h2>Hello</h2>
+{% endif %}
+```
