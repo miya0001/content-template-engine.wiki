@@ -1,14 +1,18 @@
 ## Custom filtes for WordPress
 
-### esc_html
+There are some custom filters from WordPress's validation functions.
 
-### esc_attr
+* `esc_html`
+* `esc_attr`
+* `esc_textarea`
+* `esc_url`
+* `esc_js`
 
-### esc_textarea
+For example:
 
-### esc_url
-
-### esc_js
+```
+{{ post.post_title | esc_html }}
+```
 
 ## Default filters
 
