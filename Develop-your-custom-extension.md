@@ -3,6 +3,7 @@ You can develop your custom twig extension like following
 ## Create a extension as plugin
 
 ```
+<?php
 /*
 Plugin Name: My Twig Extension
 */
