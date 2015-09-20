@@ -2,15 +2,15 @@
 
 ## Settings
 
-* [Settings](Settings)
+* [Settings for The Template Engine](Settings for The Template Engine)
 
-## Designers
+## For Designers
 
 * [Writing Template](Writing Template)
 * [Filters](Filters)
 * [Functions](Functions)
 
-## Developers
+## For Developers
 
 * [Filter Hooks](Filter Hooks)
 * [Action Hooks](Action Hooks)
