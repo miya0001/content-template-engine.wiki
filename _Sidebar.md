@@ -1,8 +1,6 @@
-## Home
+## [Home](Home)
 
-* [Home](Home)
-
-## Settings
+## Getting Started
 
 * [Settings](Settings)
 
