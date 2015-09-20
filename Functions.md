@@ -1,6 +1,6 @@
 ## Conditional Functions
 
-There is some conditional functions assigned from WordPress.
+There are some conditional functions assigned from WordPress.
 
 * `is_home()`
 * `is_front_page()`
