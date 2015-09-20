@@ -30,10 +30,8 @@ There are some conditional functions assigned from WordPress.
 For example:
 
 ```
-{% if is_singular() %}
-  {{ post.post_content | raw }}
-{% else %}
-  {{ post.post_excerpt }}
+{% if is_home() %}
+  <h2>Hello {{ acf.your_name }}!</h2>
 {% endif %}
 ```
 
