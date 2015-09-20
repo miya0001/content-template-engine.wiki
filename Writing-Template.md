@@ -18,11 +18,11 @@ Then:
 
 ### Variables from custom field
 
-If you set a custom field like following.
+If you would set a custom field,
 
 ![](https://www.evernote.com/l/ABX6xxRsIeBKlamZSirmOPnz-cuEri4ZUHYB/image.png)
 
-Then you can write template.
+Then you can write template like following.
 
 ```
 <h2>{{ post.event_title }}</h2>
