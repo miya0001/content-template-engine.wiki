@@ -1,5 +1,9 @@
 ## [Home](Home)
 
+## Settings
+
+* [Settings](Settings)
+
 ## Designers
 
 * [Writing Template](Writing Template)
@@ -8,5 +12,5 @@
 
 ## Developers
 
-* Filter Hooks
-* Action Hooks
+* [Filter Hooks](Filter Hooks)
+* [Action Hooks](Action Hooks)
