@@ -7,3 +7,6 @@
 * [Functions](Functions)
 
 ## Developers
+
+* Filter Hooks
+* Action Hooks
