@@ -4,17 +4,13 @@ There is a meta box in post/page screen.
 
 ### Enable the Twig template engine
 
-Enables the Twig template engine on the post/page.
-
-If you want to use template in the post/page, you have to check it.
+Enables the Twig template engine on the post/page. If you want to use template in the post/page, you have to check it.
 
 ### Disable the visual editor
 
 Visual Editor sometimes breaks template.
 
-If you want to use template in the post/page, you should check it.
-
-Then, visual editor would be disabled only to the post/page.
+If you want to use template in the post/page, you should check it. Then, visual editor would be disabled only to the post/page.
 
 ### Display the content editor only to administrator
 
