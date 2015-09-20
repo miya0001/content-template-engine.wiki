@@ -21,7 +21,7 @@ class My_Twig_Extension extends \Twig_Extension
         );
     }
 
-    public function get_my_posts( args = array() )
+    public function get_my_posts( $args = array() )
     {
         $posts = get_posts( $args );
         return do_something( $posts );
