@@ -11,6 +11,11 @@ Welcome to the content-template-engine wiki!
 * There is custom filters for WordPress. [See also](Filters).
 * There is custom functions for WordPress. [See also](Functions).
 
+## ## Requires
+
+* PHP 5.3 or later
+* WordPress 4.3 or later
+
 ## Screenshots
 
 ![](https://www.evernote.com/l/ABX1NGcc6cZKSpJ7p9l93rLkCOMI19_In_UB/image.png)
