@@ -1,5 +1,8 @@
 Welcome to the content-template-engine wiki!
 
+* [WordPress plugin directory](https://wordpress.org/plugins/content-template-engine/)
+* [GitHub](https://github.com/miya0001/content-template-engine)
+
 ## Features
 
 * It enables [Twig](http://twig.sensiolabs.org/) template engine in your WordPress contents.
