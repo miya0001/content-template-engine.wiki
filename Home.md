@@ -29,3 +29,7 @@ Welcome to the content-template-engine wiki!
 ### It is the output example
 
 ![](https://www.evernote.com/l/ABV8L4Vn8YJM9LWXv5q8bi_lc-bhlLD_uV8B/image.png)
+
+### Settings for the Content Template Engine
+
+![](https://www.evernote.com/l/ABWzZo9t8fdCeJg5zBOGtyrydRfFW4dImFMB/image.png)
