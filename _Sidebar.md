@@ -1,9 +1,9 @@
-[Home](Home)
+## [Home](Home)
 
-## For Template Designers
+## Designers
 
 * [Writing Template](Writing Template)
 * [Filters](Filters)
 * [Functions](Functions)
 
-## For Developers
+## Developers
