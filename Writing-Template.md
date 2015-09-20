@@ -65,7 +65,7 @@ Following example escapes html tags.
 
 The Content Template Engine is enabled `autoescape` by default.
 
-See also [Filters].
+See also [Filters](https://github.com/miya0001/content-template-engine/wiki/Filters).
 
 ## Functions
 
