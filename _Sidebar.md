@@ -1,8 +1,10 @@
-## [Home](Home)
+## Home
+
+* [Home](Home)
 
 ## Settings
 
-* [Settings for The Template Engine](Settings for The Template Engine)
+* [Settings](Settings)
 
 ## For Designers
 
