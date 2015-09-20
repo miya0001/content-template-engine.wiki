@@ -13,3 +13,4 @@
 ## For Developers
 
 * [Filter Hooks](Filter Hooks)
+* [Develop your custom extension](Develop your custom extension)
