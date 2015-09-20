@@ -12,4 +12,4 @@
 
 ## Default filters
 
-See [documentation](http://twig.sensiolabs.org/documentation).
+See [Twig documentation](http://twig.sensiolabs.org/documentation).
