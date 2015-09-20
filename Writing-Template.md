@@ -2,9 +2,9 @@
 
 ### Variables from $post object
 
-`$post` object is assigned to the template by default.
+`$post` object is assigned as `post` to the template by default.
 
-You can use `post` as `$post` in your template like following.
+You can use `post` in your template like following.
 
 ```
 <p>{{ post.post_title }}</p>
