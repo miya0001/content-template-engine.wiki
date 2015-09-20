@@ -2,7 +2,7 @@
 
 ### Variables from $post object
 
-$post is assigned by default to the template.
+`$post` object is assigned to the template by default.
 
 You can use `post` as `$post` in your template like following.
 
