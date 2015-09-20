@@ -65,6 +65,8 @@ Following example escapes html tags.
 
 The Content Template Engine is enabled `autoescape` by default.
 
+See also [Filters].
+
 ## Functions
 
 Functions can be called to generate content. Functions are called by their name followed by parentheses (()) and may have arguments.
