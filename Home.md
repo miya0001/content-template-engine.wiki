@@ -1,5 +1,7 @@
 Welcome to the content-template-engine wiki!
 
+![](https://www.evernote.com/l/ABX1NGcc6cZKSpJ7p9l93rLkCOMI19_In_UB/image.png)
+
 ## Features
 
 * It enables [Twig](http://twig.sensiolabs.org/) template engine in your WordPress contents.
