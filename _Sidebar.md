@@ -13,4 +13,3 @@
 ## For Developers
 
 * [Filter Hooks](Filter Hooks)
-* [Action Hooks](Action Hooks)
