@@ -33,7 +33,7 @@ Then you can write template like following.
 Variables by Advanced Custom Fields is assigned as `acf`.
 
 ```
-<p>{{ acf.my_field }}</p>
+<p>{{ post.acf.my_field }}</p>
 ```
 
 Also, you can use [The Repeater Fields](http://www.advancedcustomfields.com/add-ons/repeater-field/).
