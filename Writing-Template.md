@@ -43,7 +43,7 @@ Also, you can use [The Repeater Fields](http://www.advancedcustomfields.com/add-
 ```
 <table class="table table-striped">
   <tr><th>Name</th><th>Price</th></tr>
-  {% for fruit in acf.fruits %}
+  {% for fruit in post.acf.fruits %}
     <tr><td>{{ fruit.name }}</td><td class="price">{{ fruit.price | number_format }}</td></tr>
   {% endfor %}
 </table>
