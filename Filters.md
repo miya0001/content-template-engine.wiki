@@ -4,12 +4,30 @@ There are some custom filters from WordPress's validation functions.
 
 ### Post filters
 
-* `the_content` - `{{ post | post_content }}` or `{{ post.ID | post_content }}`
-* `the_excerpt` - `{{ post | the_excerpt }}` or `{{ post.ID | the_excerpt }}`
-* `the_permalink` -`{{ post | the_permalink }}` or `{{ post.ID | the_permalink }}`
-* `the_postthumbnail` - `{{ post | the_postthumbnail }}` or `{{ post.ID | the_postthumbnail }}`
-* `the_author` - `{{ post | the_author }}` or `{{ post.ID | the_author }}`
-* `the_date` - `{{ post | the_date }}` or `{{ post.ID | the_date }}`
+* `the_content`
+* `the_excerpt`
+* `the_permalink`
+* `the_postthumbnail`
+* `the_author`
+* `the_date`
+
+For example:
+
+Displays the content from the post.
+
+```
+{{ post | post_content }}
+```
+
+```
+{{ "1234" | post_content }}
+```
+
+Displays the date from the post.
+
+```
+{{ post | the_date( 'Y-m-d' ) }}
+```
 
 ### Validation
 
