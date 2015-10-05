@@ -1,6 +1,6 @@
 ## Custom filtes for WordPress
 
-There are some custom filters from WordPress's validation functions.
+There are some custom filters from WordPress functions.
 
 ### Post filters
 
