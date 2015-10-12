@@ -13,14 +13,12 @@ There are some custom filters from WordPress functions.
 
 For example:
 
-Displays the content from the post.
-
 ```
-{{ post | post_content }}
+{{ post | the_postthumbnail }}
 ```
 
 ```
-{{ "1234" | post_content }}
+{{ "1234" | the_excerpt }}
 ```
 
 Displays the date from the post.
