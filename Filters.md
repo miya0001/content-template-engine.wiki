@@ -13,15 +13,19 @@ There are some custom filters from WordPress functions.
 
 For example:
 
+Displays the post thumbnail of the `post`.
+
 ```
 {{ post | the_postthumbnail }}
 ```
+
+Displays the excerpt of the `post` that has a ID `1234`.
 
 ```
 {{ "1234" | the_excerpt }}
 ```
 
-Displays the date from the post.
+Displays the date of the `post`.
 
 ```
 {{ post | the_date( 'Y-m-d' ) }}
