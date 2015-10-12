@@ -31,7 +31,7 @@ For example:
 
 ```
 {% if is_home() %}
-  <h2>Hello {{ acf.your_name }}!</h2>
+  <h2>Hello {{ post.acf.your_name }}!</h2>
 {% endif %}
 ```
 
