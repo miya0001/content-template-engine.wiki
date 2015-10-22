@@ -53,6 +53,26 @@ Then:
 
 ![](https://www.evernote.com/l/ABXEaughf8BPLogS6S6sckTrzazjMv_ILaEB/image.png)
 
+### Variables from Smart Custom Fields
+
+https://wordpress.org/plugins/smart-custom-fields/
+
+Variables by Smart Custom Fields is assigned as `scf`.
+
+```
+<p>{{ post.scf.my_field }}</p>
+```
+
+Also, you can use repeater fields.
+
+```
+<table class="table table-striped">
+  <tr><th>Name</th><th>Price</th></tr>
+  {% for fruit in post.acf.fruits %}
+    <tr><td>{{ fruit.name }}</td><td class="price">{{ fruit.price | number_format }}</td></tr>
+  {% endfor %}
+</table>
+```
 ## Filters
 
 Variables can be modified by filters. Filters are separated from the variable by a pipe symbol `|`. Multiple filters can be chained. The output of one filter is applied to the next.
