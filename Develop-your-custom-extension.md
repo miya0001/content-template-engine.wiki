@@ -34,7 +34,7 @@ class My_Twig_Extension extends \Twig_Extension
 }
 
 // Register your custom extension
-add_filter( 'content_template_engine_twig_options', function( $extensions ){
+add_filter( 'content_template_engine_twig_extensions', function( $extensions ){
     $extensions[] = new My_Twig_Extension(); // your extension's class
     return $extensions;
 } );
